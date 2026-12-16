@@ -1821,7 +1821,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
 /* ---------- MANI'CURED HOME SALON: rebuilt Luxury Beauty Editorial —
    approved palette, one-line intro, concise responsibilities with no band,
    numbering, dividers or repeated English labels, and the creative work
-   shown large in a staggered editorial spread without phone frames ---------- */
+   shown large in a staggered editorial spread, reels in slim phone frames ---------- */
 #homesalon{background:linear-gradient(180deg,#FCF8F6 0%,#FAF1F1 55%,#F3E5E7 100%);color:#51494B;--accent:#C99CA8;--accent-deep:#51343D;--case-line:#DEC9CE;padding-block:clamp(44px,5vw,68px)}
 #homesalon>.wrap{width:min(85%,1760px);max-width:1760px}
 #homesalon .hs-hero{max-width:1080px;margin-inline:auto;text-align:center}
@@ -1848,6 +1848,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
 #homesalon figure.hs-screen{margin:0}
 #homesalon .hs-screen{position:relative;aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:#F3E5E7;box-shadow:0 18px 44px rgba(81,52,61,.14)}
 #homesalon .hs-screen .reel-video{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;cursor:pointer}
+/* Slim phone frames restored around the two reels, sized to their gallery
+   columns so the staggered balance with the four designs is unchanged */
+#homesalon .hs-phone{width:100%;margin:0;padding:8px;border:0;border-radius:clamp(28px,3.6vw,52px);background:#1E1216;box-shadow:0 18px 44px rgba(81,52,61,.2)}
+#homesalon .hs-phone::before,#homesalon .hs-phone::after{display:none}
+#homesalon .hs-phone .case-phone-screen{border-radius:clamp(22px,3vw,45px)}
+#homesalon .hs-phone .case-phone-screen::before{width:min(96px,32%);height:clamp(14px,1.6vw,24px);top:clamp(6px,.8vw,10px)}
 #homesalon .hs-story-img{display:block;width:100%;height:100%;object-fit:cover}
 #homesalon .hs-story-img--contain{object-fit:contain;background:#FBF2F2}
 #homesalon .hs-caption{margin:14px 0 0;text-align:center;font-size:1.08rem;font-weight:700;color:#51343D;line-height:1.8}
@@ -2541,7 +2547,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
         </figure>
         <div class="mc-reel"><figure class="maher-phone reel-card">
           <div class="maher-phone-screen reel-wrap">
-            <video class="reel-video" playsinline preload="none" poster="asset-9f9989960c44.jpg" src="asset-91763018d50c.bin" aria-label="ريل مجوهرات ماهر — اضغط للتشغيل أو الإيقاف"></video>
+            <video class="reel-video" playsinline preload="none" poster="asset-9f9989960c44.jpg" src="asset-91763018d50c.jpg" aria-label="ريل مجوهرات ماهر — اضغط للتشغيل أو الإيقاف"></video>
             <img class="reel-poster" src="asset-9f9989960c44.jpg" alt="" aria-hidden="true" decoding="async">
             <button type="button" class="reel-sound" aria-label="تشغيل ريل مجوهرات ماهر بالصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>تشغيل بالصوت</button>
           </div>
@@ -2550,7 +2556,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
         </div>
         <div class="mc-reel"><figure class="maher-phone reel-card">
           <div class="maher-phone-screen reel-wrap">
-            <video class="reel-video" playsinline preload="none" poster="asset-6c4d23fe1fd2.jpg" src="asset-df1ea4c14106.bin" aria-label="ريل أقراط أيام الأسبوع من مجوهرات ماهر — اضغط للتشغيل أو الإيقاف"></video>
+            <video class="reel-video" playsinline preload="none" poster="asset-6c4d23fe1fd2.jpg" src="asset-df1ea4c14106.jpg" aria-label="ريل أقراط أيام الأسبوع من مجوهرات ماهر — اضغط للتشغيل أو الإيقاف"></video>
             <img class="reel-poster" src="asset-6c4d23fe1fd2.jpg" alt="" aria-hidden="true" decoding="async">
             <button type="button" class="reel-sound" aria-label="تشغيل ريل أقراط أيام الأسبوع من مجوهرات ماهر بالصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>تشغيل بالصوت</button>
           </div>
@@ -2706,7 +2712,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
         <div class="sr2-reel sr2-content-reel">
           <figure class="case-phone reel-card">
             <div class="case-phone-screen reel-wrap">
-              <video class="reel-video" playsinline preload="none" poster="asset-bb4830e64623.jpg" src="asset-07c6a86666a8.bin" aria-label="ريل زيت الشعر من SOFT ROOTS — اضغط للتشغيل أو الإيقاف"></video>
+              <video class="reel-video" playsinline preload="none" poster="asset-bb4830e64623.jpg" src="asset-07c6a86666a8.jpg" aria-label="ريل زيت الشعر من SOFT ROOTS — اضغط للتشغيل أو الإيقاف"></video>
             <img class="reel-poster" src="asset-bb4830e64623.jpg" alt="" aria-hidden="true" decoding="async">
               <button type="button" class="reel-sound" aria-label="تشغيل ريل زيت الشعر من SOFT ROOTS بالصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>تشغيل بالصوت</button>
             </div>
@@ -2839,7 +2845,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
         <div class="mp-reel">
           <figure class="case-phone">
             <div class="case-phone-screen reel-wrap">
-              <video class="reel-video" playsinline preload="none" poster="asset-e6932c926d71.jpg" src="asset-a57baccda349.bin" aria-label="ريل الجل بوليش من MANI’CURED PRODUCTS — اضغط للتشغيل أو الإيقاف"></video>
+              <video class="reel-video" playsinline preload="none" poster="asset-e6932c926d71.jpg" src="asset-a57baccda349.jpg" aria-label="ريل الجل بوليش من MANI’CURED PRODUCTS — اضغط للتشغيل أو الإيقاف"></video>
             <img class="reel-poster" src="asset-e6932c926d71.jpg" alt="" aria-hidden="true" decoding="async">
               <button type="button" class="reel-sound" aria-label="تشغيل ريل الجل بوليش من MANI’CURED PRODUCTS بالصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>تشغيل بالصوت</button>
             </div>
@@ -2894,10 +2900,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
       </div>
       <div class="hs-gallery">
         <div class="hs-item hs-item--xl hs-reel">
-          <figure class="hs-screen reel-wrap">
-            <video class="reel-video" playsinline preload="none" poster="asset-58b7da78a5f6.jpg" src="asset-cd3715f8c228.bin" aria-label="ريل جلسة مساج من MANI’CURED HOME SALON — اضغط للتشغيل أو الإيقاف"></video>
+          <figure class="case-phone hs-phone">
+            <div class="case-phone-screen reel-wrap">
+            <video class="reel-video" playsinline preload="none" poster="asset-58b7da78a5f6.jpg" src="asset-cd3715f8c228.jpg" aria-label="ريل جلسة مساج من MANI’CURED HOME SALON — اضغط للتشغيل أو الإيقاف"></video>
             <img class="reel-poster" src="asset-58b7da78a5f6.jpg" alt="" aria-hidden="true" decoding="async">
             <button type="button" class="reel-sound" aria-label="تشغيل ريل جلسة المساج من MANI’CURED HOME SALON بالصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>تشغيل بالصوت</button>
+            </div>
           </figure>
           <p class="hs-caption">ريل جلسة المساج</p>
         </div>
@@ -2926,10 +2934,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
           <p class="hs-caption">تصميم شمع الكلوروفيل</p>
         </div>
         <div class="hs-item hs-item--xl hs-reel">
-          <figure class="hs-screen reel-wrap">
-            <video class="reel-video" playsinline preload="none" poster="asset-d21f96ed2e4f.jpg" src="asset-903d9b842a04.bin" aria-label="ريل الدلكة من MANI’CURED HOME SALON — اضغط للتشغيل أو الإيقاف"></video>
+          <figure class="case-phone hs-phone">
+            <div class="case-phone-screen reel-wrap">
+            <video class="reel-video" playsinline preload="none" poster="asset-d21f96ed2e4f.jpg" src="asset-903d9b842a04.jpg" aria-label="ريل الدلكة من MANI’CURED HOME SALON — اضغط للتشغيل أو الإيقاف"></video>
             <img class="reel-poster" src="asset-d21f96ed2e4f.jpg" alt="" aria-hidden="true" decoding="async">
             <button type="button" class="reel-sound" aria-label="تشغيل ريل الدلكة من MANI’CURED HOME SALON بالصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>تشغيل بالصوت</button>
+            </div>
           </figure>
           <p class="hs-caption">ريل الدلكة السودانية</p>
         </div>
